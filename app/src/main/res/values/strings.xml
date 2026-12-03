@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TaskMate AI</string>
+    <string name="reminder_channel_name">কাজের রিমাইন্ডার ও অ্যালার্ম</string>
+    <string name="reminder_channel_desc">নির্ধারিত সময়ের কাজ ও টেস্ট অ্যালার্মের জন্য উচ্চ-অগ্রাধিকার নোটিফিকেশন</string>
+    <string name="followup_channel_name">স্মার্ট ফলো-আপ</string>
+    <string name="followup_channel_desc">কাজ শুরু হয়েছে কিনা বা পুনঃনির্ধারণের জন্য ফলো-আপ রিমাইন্ডার</string>
+    <string name="planner_channel_name">রাতের দৈনিক পরিকল্পনা</string>
+    <string name="planner_channel_desc">প্রতিদিন রাতে আগামীকালের পরিকল্পনা মনে করিয়ে দেওয়ার নোটিফিকেশন</string>
+</resources>

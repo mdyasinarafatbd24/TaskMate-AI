@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.TaskMateAI" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.TaskMateAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0F172A</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.TaskMateAI</item>
+    </style>
+
+    <style name="Theme.TaskMateAI.Alarm" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B1220</item>
+        <item name="android:statusBarColor">#0B1220</item>
+        <item name="android:navigationBarColor">#0B1220</item>
+    </style>
+</resources>
